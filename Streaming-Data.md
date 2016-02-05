@@ -2,7 +2,7 @@ Planet Stream Data
 ==================
 
 
-{
+    {
 	"metadata": {
 		"id": "37032875",
 		"created_at": "2016-02-05T23:19:55Z",
@@ -154,4 +154,4 @@ Planet Stream Data
 			"lon": "31.3143128"
 		}]
 	}]
-}
+    }

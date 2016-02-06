@@ -1,6 +1,7 @@
 Planet Stream Data
 ==================
 
+The format of the data coming from the planet stream looks like this:
 
     {
 	"metadata": {

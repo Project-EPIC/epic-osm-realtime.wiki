@@ -12,9 +12,9 @@ The mongo server on osm.yetilabs.co has the following databases:
 
 These databases have the following collections:
 
-   > show collections
-    changesets
-    nodes
-    relations
-    users
-    ways
+    > show collections
+      changesets
+      nodes
+      relations
+      users
+      ways

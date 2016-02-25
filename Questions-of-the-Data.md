@@ -4,6 +4,6 @@
 1. Number of new highways, roads, infrastructure
 
 Questions I'm starting with to get a hang of mongodb using Aggregation framework  
-2. Maximum, Minimum, Avg # of edits made by any one user  
+1. Maximum, Minimum, Avg # of edits made by any one user  
 2. User with Maximum changesets  
-2. User with Maximum changes ( changesets * num_changes )
+3. User with Maximum changes ( changesets * num_changes )
